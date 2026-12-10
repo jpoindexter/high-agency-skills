@@ -98,3 +98,9 @@ Add a skill: create a `.md` file in `skills/` with frontmatter (`name`, `descrip
 ## License
 
 MIT — steal freely, credit optionally.
+
+## A task to try
+
+A dependency is unavailable. Identify an independent check that can still advance the authorized task and state what remains blocked.
+
+Open [agency-check](skills/agency-check/SKILL.md).
